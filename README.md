@@ -23,11 +23,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=58A6FF&background=0D111700&center=true&vCenter=true&multiline=false&width=620&height=35&lines=import+torch%2C+numpy+as+np%2C+srinath;srinath.build(%5B'Macro+Intelligence'%2C+'Multimodal+DL'%2C+'Full+Stack'%5D);Forecasting+solar+PV+ramps+with+ResNet+%2B+LSTM;Connecting+global+data+to+market+decisions...;Status%3A+Open+to+full-time+roles+%26+internships+%F0%9F%9A%80" alt="ML Terminal Typing" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srinath9121/srinath9121/pacmangraph/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/srinath9121/srinath9121/pacmangraph/pacman-contribution-graph.svg">
-  <img alt="Pacman eating my contribution graph" src="https://raw.githubusercontent.com/srinath9121/srinath9121/pacmangraph/pacman-contribution-graph.svg">
-</picture>
 
 Open to full-time roles / internships.
 
